@@ -42,6 +42,7 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   shaudan: { title: "Shaudan", tag: "Wholesale Mobile App" },
   "tech-canvas": { title: "Tech Canvas", tag: "Website, Social & Email" },
   techwaresoft: { title: "Techwaresoft", tag: "Company Profile" },
+  ecowarmth: { title: "EcoWarmth Grants", tag: "Brand Identity & Web Design" },
   marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
   nomora: { title: "Nomora Homes", tag: "Investor Profile" },
   vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
@@ -122,6 +123,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     summary:
       "Website design for a branding, web and marketing studio — electric blue on warm charcoal, turning scattered services into one clear studio story, designed thumb-first.",
     accent: "#1f3bff",
+  },
+  {
+    slug: "ecowarmth",
+    title: "EcoWarmth Grants",
+    client: "EcoWarmth Grants",
+    industry: "Home Energy · UK",
+    deliverable: "Brand Identity & Web Design",
+    year: "2026",
+    summary:
+      "Making government grants feel warm, simple and trustworthy — brand identity and website for a UK ECO4 heating-grants provider, from logo and colour to a 60-second eligibility check.",
+    accent: "#1f8a5b",
   },
   {
     slug: "techwaresoft",

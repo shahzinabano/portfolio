@@ -744,6 +744,79 @@
         "w": 1600,
         "h": 1251
       }
+    },
+    "ecowarmth": {
+      "pages": [
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1120,
+          "slice": true
+        }
+      ],
+      "thumb": {
+        "w": 1600,
+        "h": 1251
+      }
     }
   },
   "work": [
@@ -771,6 +844,11 @@
       "src": "/work/5.webp",
       "w": 1400,
       "h": 1675
+    },
+    {
+      "src": "/work/ecowarmth.webp",
+      "w": 1400,
+      "h": 1095
     },
     {
       "src": "/work/marjan.webp",
