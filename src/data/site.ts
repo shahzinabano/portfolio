@@ -36,6 +36,11 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   "3": { title: "Mony — Pay Like a Local", tag: "Fintech Emailers" },
   "4": { title: "Runway Influence", tag: "Email Design" },
   "5": { title: "Design Team X", tag: "Transactional Email" },
+  oralease: { title: "OralEase", tag: "HealthTech Product Design" },
+  mony: { title: "Mony", tag: "Brand Identity & iOS App" },
+  "rox-studio": { title: "Rox Studio", tag: "Website Design & Branding" },
+  shaudan: { title: "Shaudan", tag: "Wholesale Mobile App" },
+  "tech-canvas": { title: "Tech Canvas", tag: "Website, Social & Email" },
 };
 
 export type WorkItem = { src: string; w: number; h: number; title: string; tag: string };
@@ -74,22 +79,55 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     slug: "oralease",
     title: "OralEase",
     client: "OralEase",
-    industry: "Dental SaaS",
-    deliverable: "Website Design",
+    industry: "HealthTech SaaS",
+    deliverable: "Product Design",
     year: "2026",
     summary:
-      "A landing experience for a dental practice platform — turning appointments, patient records and everyday admin into one calm, trustworthy story.",
-    accent: "#c8102e",
+      "Dental practice management, reimagined — an end-to-end product: clinic dashboard, patient mobile app, marketing website and a brand identity built around one calm, transparent tooth.",
+    accent: "#4a6cf7",
+  },
+  {
+    slug: "mony",
+    title: "Mony",
+    client: "Mony",
+    industry: "Fintech",
+    deliverable: "Brand Identity & iOS App",
+    year: "2026",
+    summary:
+      "Paying in India, made local — a UPI wallet for international visitors. Brand, iOS app and campaign, from the first five minutes after landing to the first cup of chai.",
+    accent: "#6a3df0",
+  },
+  {
+    slug: "shaudan",
+    title: "Shaudan",
+    client: "Shaudan",
+    industry: "B2B Wholesale",
+    deliverable: "Mobile App Design",
+    year: "2026",
+    summary:
+      "Digitising the wholesale handshake — a bazaar in your pocket for shopkeepers and wholesalers: bulk pricing, orders, invoices, delivery routes and chat, in their own language.",
+    accent: "#1d6b45",
+  },
+  {
+    slug: "rox-studio",
+    title: "Rox Studio",
+    client: "Rox Studio",
+    industry: "Creative Agency",
+    deliverable: "Website Design & Branding",
+    year: "2026",
+    summary:
+      "Website design for a branding, web and marketing studio — electric blue on warm charcoal, turning scattered services into one clear studio story, designed thumb-first.",
+    accent: "#1f3bff",
   },
   {
     slug: "tech-canvas",
     title: "Tech Canvas",
     client: "The Tech Canvas",
     industry: "ERP · Odoo",
-    deliverable: "Website Design & Development",
+    deliverable: "Website, Social & Email",
     year: "2026",
     summary:
-      "A website for an Odoo ERP partner — turning a complex product into a clear story for trading, retail and e-commerce businesses, with a bold blue system across desktop and mobile.",
+      "A website for an Odoo ERP partner — turning a complex product into a clear story for trading, retail and e-commerce businesses, carried through mobile, a social series and newsletters in one bold blue system.",
     accent: "#5b5bf0",
   },
   {

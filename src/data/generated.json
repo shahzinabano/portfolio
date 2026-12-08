@@ -205,13 +205,33 @@
         },
         {
           "w": 2200,
-          "h": 1605,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 718,
           "slice": true
         }
       ],
       "thumb": {
         "w": 1600,
-        "h": 936
+        "h": 1251
       }
     },
     "tech-canvas": {
@@ -249,7 +269,7 @@
       ],
       "thumb": {
         "w": 1600,
-        "h": 935
+        "h": 1251
       }
     },
     "vertix": {
@@ -372,6 +392,27 @@
         "w": 1600,
         "h": 935
       }
+    },
+    "mony": {
+      "pages": [],
+      "thumb": {
+        "w": 1600,
+        "h": 1251
+      }
+    },
+    "rox-studio": {
+      "pages": [],
+      "thumb": {
+        "w": 1600,
+        "h": 1251
+      }
+    },
+    "shaudan": {
+      "pages": [],
+      "thumb": {
+        "w": 1600,
+        "h": 1251
+      }
     }
   },
   "work": [
@@ -399,6 +440,31 @@
       "src": "/work/5.webp",
       "w": 1400,
       "h": 1675
+    },
+    {
+      "src": "/work/mony.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/oralease.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/rox-studio.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/shaudan.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/tech-canvas.webp",
+      "w": 1400,
+      "h": 1095
     }
   ],
   "hero": {

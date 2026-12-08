@@ -33,6 +33,8 @@ export function WorkSphere() {
   // repeat the thumbnails to fill the sphere
   const cards = useMemo(() => Array.from({ length: COUNT }, (_, i) => work[i % Math.max(work.length, 1)]).filter(Boolean), []);
   const points = useMemo(() => fibonacci(cards.length), [cards.length]);
+  // landscape covers get a little wider so every card carries similar visual weight
+  const widths = useMemo(() => cards.map((c) => (c.w > c.h ? 1.3 : 1)), [cards]);
 
   const state = useRef({ rx: -0.25, ry: 0, vx: 0, vy: 0.0025, drag: false, lx: 0, ly: 0, moved: 0, scroll: 0 });
 
@@ -72,7 +74,7 @@ export function WorkSphere() {
         const z2 = py * sx + z1 * cx;
         const persp = 1.9 / (1.9 - z2);
         const depth = (z2 + 1) / 2; // 0 back → 1 front
-        el.style.width = `${cw}px`;
+        el.style.width = `${cw * widths[i]}px`;
         el.style.transform = `translate3d(${x1 * R * persp - cw / 2}px, ${y2 * R * persp}px, 0) translateY(-50%) scale(${persp * 0.72}) rotateY(${-x1 * 32}deg) rotateX(${y2 * 22}deg)`;
         el.style.opacity = String(0.12 + depth * 0.88);
         el.style.filter = depth < 0.45 ? `blur(${(0.45 - depth) * 5}px) grayscale(0.6)` : "none";
@@ -84,7 +86,7 @@ export function WorkSphere() {
       cancelAnimationFrame(raf);
       io.disconnect();
     };
-  }, [points]);
+  }, [points, widths]);
 
   // scroll momentum gives the sphere a nudge
   useEffect(() => {
@@ -149,6 +151,7 @@ export function WorkSphere() {
               }}
               data-card={i}
               className={styles.card}
+              style={{ aspectRatio: `${c.w} / ${c.h}` }}
               onMouseEnter={() => setHover(c)}
               onMouseLeave={() => setHover(null)}
               aria-label={`Open ${c.title}`}
