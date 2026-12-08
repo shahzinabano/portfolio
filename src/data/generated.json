@@ -4,131 +4,111 @@
       "pages": [
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1041,
+          "slice": true
         }
       ],
       "thumb": {
         "w": 1600,
-        "h": 935
+        "h": 1251
       }
     },
     "nomora": {
       "pages": [
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 999,
+          "slice": true
         }
       ],
       "thumb": {
         "w": 1600,
-        "h": 935
+        "h": 1251
       }
     },
     "oralease": {
@@ -331,103 +311,58 @@
       "pages": [
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1650,
+          "slice": true
         },
         {
           "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
-        },
-        {
-          "w": 2200,
-          "h": 1238,
-          "slice": false
+          "h": 1514,
+          "slice": true
         }
       ],
       "thumb": {
         "w": 1600,
-        "h": 935
+        "h": 1251
       }
     },
     "dancing-puppet": {
@@ -746,6 +681,69 @@
         "w": 1600,
         "h": 1251
       }
+    },
+    "techwaresoft": {
+      "pages": [
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 1650,
+          "slice": true
+        },
+        {
+          "w": 2200,
+          "h": 842,
+          "slice": true
+        }
+      ],
+      "thumb": {
+        "w": 1600,
+        "h": 1251
+      }
     }
   },
   "work": [
@@ -775,7 +773,17 @@
       "h": 1675
     },
     {
+      "src": "/work/marjan.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
       "src": "/work/mony.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/nomora.webp",
       "w": 1400,
       "h": 1095
     },
@@ -796,6 +804,16 @@
     },
     {
       "src": "/work/tech-canvas.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/techwaresoft.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    {
+      "src": "/work/vertix.webp",
       "w": 1400,
       "h": 1095
     }

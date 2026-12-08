@@ -41,6 +41,10 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   "rox-studio": { title: "Rox Studio", tag: "Website Design & Branding" },
   shaudan: { title: "Shaudan", tag: "Wholesale Mobile App" },
   "tech-canvas": { title: "Tech Canvas", tag: "Website, Social & Email" },
+  techwaresoft: { title: "Techwaresoft", tag: "Company Profile" },
+  marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
+  nomora: { title: "Nomora Homes", tag: "Investor Profile" },
+  vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
 };
 
 export type WorkItem = { src: string; w: number; h: number; title: string; tag: string };
@@ -120,6 +124,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     accent: "#1f3bff",
   },
   {
+    slug: "techwaresoft",
+    title: "Techwaresoft",
+    client: "Techwaresoft",
+    industry: "Technology Agency",
+    deliverable: "Company Profile",
+    year: "2026",
+    summary:
+      "Software partner, clearly presented — a company profile for a UAE technology agency, turning services, process and track record into a confident deep-blue presentation.",
+    accent: "#1d3fd6",
+  },
+  {
     slug: "tech-canvas",
     title: "Tech Canvas",
     client: "The Tech Canvas",
@@ -133,12 +148,12 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
   {
     slug: "marjan",
     title: "Marjan",
-    client: "Marjan Technical Services",
+    client: "Marjan Aldhyd",
     industry: "HVAC & MEP",
-    deliverable: "Company Profile",
+    deliverable: "Company Profile & Presentation",
     year: "2026",
     summary:
-      "A company profile for a Dubai-based technical services firm — HVAC, electrical and plumbing works laid out with clarity, warmth and a confident brand rhythm.",
+      "Company profile, built on trust — presentation design for a Dubai MEP and fit-out company, laying out HVAC, electrical and plumbing works with clarity, warmth and a confident brand rhythm.",
     accent: "#a8433f",
   },
   {
@@ -146,10 +161,10 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     title: "Nomora",
     client: "Nomora Homes",
     industry: "Real Estate",
-    deliverable: "Company Profile",
+    deliverable: "Investor Profile",
     year: "2026",
     summary:
-      "An investor-facing profile for a real estate brand: bold typography, fresh greens and data that makes the case for buying in.",
+      "Dubai property, made investable — an investor profile for a Dubai real-estate company: bold typography, fresh greens and data that makes the case for buying in.",
     accent: "#4f9a1e",
   },
   {
@@ -157,10 +172,10 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     title: "Vertix",
     client: "Vertix",
     industry: "SaaS Startup",
-    deliverable: "Company Profile",
+    deliverable: "Company Profile & Pitch Deck",
     year: "2026",
     summary:
-      "A pitch-ready company profile for a customer-support platform — problem, product, traction and business model in an electric blue system.",
+      "Support, finally in one inbox — a company profile and pitch deck for a customer-support SaaS: problem, product, traction and business model in an electric blue system.",
     accent: "#1f3bff",
   },
 ];
