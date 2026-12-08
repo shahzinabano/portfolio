@@ -43,6 +43,7 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   "tech-canvas": { title: "Tech Canvas", tag: "Website, Social & Email" },
   techwaresoft: { title: "Techwaresoft", tag: "Company Profile" },
   ecowarmth: { title: "EcoWarmth Grants", tag: "Brand Identity & Web Design" },
+  "rox-brand": { title: "Rox Studio Brand", tag: "Brand Guidelines & Profile" },
   marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
   nomora: { title: "Nomora Homes", tag: "Investor Profile" },
   vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
@@ -122,6 +123,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     year: "2026",
     summary:
       "Website design for a branding, web and marketing studio — electric blue on warm charcoal, turning scattered services into one clear studio story, designed thumb-first.",
+    accent: "#1f3bff",
+  },
+  {
+    slug: "rox-brand",
+    title: "Rox Studio Brand",
+    client: "Rox Studio",
+    industry: "Creative Agency",
+    deliverable: "Brand Guidelines & Company Profile",
+    year: "2026",
+    summary:
+      "One studio, one clear brand — the brand book and sales deck for a design, web and marketing studio: logo versions, Rox Blue palette, type, and a company profile that puts it all to work.",
     accent: "#1f3bff",
   },
   {
