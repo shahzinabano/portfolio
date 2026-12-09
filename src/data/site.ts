@@ -44,6 +44,7 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   techwaresoft: { title: "Techwaresoft", tag: "Company Profile" },
   ecowarmth: { title: "EcoWarmth Grants", tag: "Brand Identity & Web Design" },
   "rox-brand": { title: "Rox Studio Brand", tag: "Brand Guidelines & Profile" },
+  halven: { title: "HALVEN", tag: "Brand Identity & Packaging" },
   marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
   nomora: { title: "Nomora Homes", tag: "Investor Profile" },
   vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
@@ -135,6 +136,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     summary:
       "One studio, one clear brand — the brand book and sales deck for a design, web and marketing studio: logo versions, Rox Blue palette, type, and a company profile that puts it all to work.",
     accent: "#1f3bff",
+  },
+  {
+    slug: "halven",
+    title: "HALVEN",
+    client: "HALVEN",
+    industry: "Premium Tea",
+    deliverable: "Brand Identity & Packaging",
+    year: "2026",
+    summary:
+      "Tea, taken slowly — identity and packaging for a premium loose-leaf tea house: a quiet gold monogram, three blends in deep jewel tones, and one calm system from tin to shopping bag.",
+    accent: "#2f4a3a",
   },
   {
     slug: "ecowarmth",
