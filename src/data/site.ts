@@ -45,6 +45,7 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   ecowarmth: { title: "EcoWarmth Grants", tag: "Brand Identity & Web Design" },
   "rox-brand": { title: "Rox Studio Brand", tag: "Brand Guidelines & Profile" },
   halven: { title: "HALVEN", tag: "Brand Identity & Packaging" },
+  sola: { title: "SOLA", tag: "Brand Identity & Packaging" },
   marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
   nomora: { title: "Nomora Homes", tag: "Investor Profile" },
   vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
@@ -147,6 +148,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     summary:
       "Tea, taken slowly — identity and packaging for a premium loose-leaf tea house: a quiet gold monogram, three blends in deep jewel tones, and one calm system from tin to shopping bag.",
     accent: "#2f4a3a",
+  },
+  {
+    slug: "sola",
+    title: "SOLA",
+    client: "SOLA",
+    industry: "Sun Care · Skincare",
+    deliverable: "Brand Identity & Packaging",
+    year: "2026",
+    summary:
+      "A sun-care brand that treats SPF like skincare — soft, colourful and quietly confident: a sunny wordmark, three pastels with one glow, and packaging from face fluid to after-sun.",
+    accent: "#f2a65a",
   },
   {
     slug: "ecowarmth",
