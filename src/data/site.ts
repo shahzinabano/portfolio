@@ -46,6 +46,7 @@ const workMeta: Record<string, { title: string; tag: string }> = {
   "rox-brand": { title: "Rox Studio Brand", tag: "Brand Guidelines & Profile" },
   halven: { title: "HALVEN", tag: "Brand Identity & Packaging" },
   sola: { title: "SOLA", tag: "Brand Identity & Packaging" },
+  felony: { title: "FELONY", tag: "Label & Packaging" },
   marjan: { title: "Marjan Aldhyd", tag: "Company Profile" },
   nomora: { title: "Nomora Homes", tag: "Investor Profile" },
   vertix: { title: "Vertix", tag: "Company Profile & Pitch Deck" },
@@ -159,6 +160,17 @@ const caseMeta: Omit<CaseStudy, "thumb" | "pages">[] = [
     summary:
       "A sun-care brand that treats SPF like skincare — soft, colourful and quietly confident: a sunny wordmark, three pastels with one glow, and packaging from face fluid to after-sun.",
     accent: "#f2a65a",
+  },
+  {
+    slug: "felony",
+    title: "FELONY",
+    client: "FELONY",
+    industry: "E-liquid · Zero Nicotine",
+    deliverable: "Label & Packaging",
+    year: "2026",
+    summary:
+      "A label that fights back — five flavours, one outlaw: bold illustrated labels for a zero-nicotine shortfill range, each flavour owning its colour, built for the shelf and the small print.",
+    accent: "#d7e526",
   },
   {
     slug: "ecowarmth",
